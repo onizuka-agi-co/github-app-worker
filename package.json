@@ -1,0 +1,21 @@
+{
+  "name": "github-app-worker",
+  "version": "1.0.0",
+  "description": "GitHub App webhook server for Cloudflare Workers",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": ["github", "webhook", "cloudflare-workers", "hono"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "hono": "^4.12.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.68.0"
+  }
+}

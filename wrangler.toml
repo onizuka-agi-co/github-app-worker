@@ -1,0 +1,13 @@
+name = "github-app-webhook"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# Account ID (find in Cloudflare dashboard)
+# account_id = "your-account-id"
+
+# Secrets (set via command line):
+# wrangler secret put GITHUB_APP_ID
+# wrangler secret put GITHUB_APP_PRIVATE_KEY
+# wrangler secret put WEBHOOK_SECRET (optional)
+
+# No vars here - use secrets for sensitive data
